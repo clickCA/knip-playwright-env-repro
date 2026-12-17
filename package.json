@@ -1,0 +1,13 @@
+{
+  "name": "knip-playwright-env-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "knip --no-exit-code",
+    "check:static": "knip --config knip.static.json --no-exit-code"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "knip": "6.56.2"
+  }
+}

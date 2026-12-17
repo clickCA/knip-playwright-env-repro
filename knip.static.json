@@ -1,0 +1,9 @@
+{
+  "playwright": {
+    "config": [],
+    "entry": [
+      "playwright.config.js",
+      "tests/**/*.spec.js"
+    ]
+  }
+}
